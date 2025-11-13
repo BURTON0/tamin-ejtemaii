@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ورود به ShadowBit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="login-container">
+    <h1>ورود و انتقال</h1>
+    <input type="text" placeholder="کد ملی را وارد کنید">
+    <input type="password" placeholder="رمز عبود : 1225446">
+    <button id="login-btn">ورود و انتقال</button>
+  </div>
+
+  <script>
+    const loginBtn = document.getElementById('login-btn');
+    loginBtn.addEventListener('click', () => {
+      // رفتن به صفحه اصلی
+      window.location.href = 'main.html';
+    });
+  </script>
+</body>
+</html>

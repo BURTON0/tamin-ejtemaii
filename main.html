@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صفحه اصلی</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="main-container">
+
+    <!-- عکس بالا -->
+    <img src="1763055663618.png" alt="Logo" class="top-image">
+
+    <!-- مستطیل‌ها -->
+    <div class="box">سلام</div>
+    <div class="box">خدمات ما</div>
+    <div class="box" id="recovery">بازیابی</div>
+  </div>
+
+  <script>
+    // JS برای مستطیل بازیابی
+    const recoveryBox = document.getElementById('recovery');
+    recoveryBox.addEventListener('click', () => {
+      window.location.href = 'recovery.html';
+    });
+  </script>
+</body>
+</html>

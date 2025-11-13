@@ -1,0 +1,125 @@
+/* بدنۀ سایت و پس‌زمینه موجی */
+body {
+  margin: 0;
+  font-family: sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #00aaff, #ffffff, #00aaff, #ffffff);
+  background-size: 200% 200%;
+  animation: wave 10s linear infinite;
+  color: rgb(0, 0, 0);
+}
+
+@keyframes wave {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* فرم ورود */
+.login-container {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  backdrop-filter: blur(8px);
+  z-index: 10;
+}
+
+.login-container h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.login-container input {
+  display: block;
+  width: 250px;
+  padding: 12px;
+  margin: 10px auto;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: rgba(99, 99, 99, 0.2);
+  color: rgb(0, 0, 0);
+  text-align: center;
+  font-size: 1rem;
+}
+
+.login-container input::placeholder {
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.login-container button {
+  margin-top: 15px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  background-color: rgba(0, 0, 0, 0.3);
+  color: rgb(0, 0, 0);
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.login-container button:hover {
+  background-color: rgba(255,255,255,0.5);
+}
+
+/* صفحه اصلی */
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding-top: 40px;
+}
+
+.box {
+  width: 300px;
+  padding: 30px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  text-align: center;
+  font-size: 1.5rem;
+  backdrop-filter: blur(8px);
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+
+.box:hover {
+  transform: scale(1.05);
+}
+
+/* لینک داخل کادر */
+.link-box {
+  display: block;
+  width: 300px;
+  padding: 20px;
+  margin-top: 20px;
+  text-align: center;
+  background: rgba(8, 8, 8, 0.2);
+  color: rgb(0, 0, 0);
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 1.2rem;
+  backdrop-filter: blur(8px);
+  transition: transform 0.3s, background 0.3s;
+}
+
+.link-box:hover {
+  transform: scale(1.05);
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/* تصویر بالا */
+.top-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 30px;
+  border: 3px solid rgba(255,255,255,0.5);
+  backdrop-filter: blur(5px);
+}
